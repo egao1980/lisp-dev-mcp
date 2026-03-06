@@ -37,7 +37,8 @@
            #:update-port-in-config
            #:read-config
            #:write-config
-           #:make-default-config))
+           #:make-default-config
+           #:dev-tools))
 (in-package #:40ants-lisp-dev-mcp/core)
 
 
