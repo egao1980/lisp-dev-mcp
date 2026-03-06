@@ -12,7 +12,16 @@
                               "MCP"
                               "CLI"
                               "JSON"
-                              "TOML"))
+                              "TOML"
+                              "CST"
+                              "AST"
+                              "LLM"))
+  (0.4.0 2027-01-01
+   "* Added paredit-style structural editing tools (wrap, unwrap, raise, slurp, barf, kill, transpose, split, join).
+* Added sexp-replace, sexp-insert-before, sexp-insert-after for code replacement and insertion.
+* Added sexp-show-structure and sexp-get-enclosing for code inspection.
+* Added sexp-to-json-ast for CST-based JSON AST output.
+* Added Eclector-based CST parser with source position tracking.")
   (0.3.0 2026-10-08
          "* Added Codex config support in `.codex/config.toml`, including creation of missing files, directories and MCP sections. Existing enabled and timeout values are preserved; absent values default to true, 10 and 60 seconds.
 * Added `:AGENTS` to `start-server` and `--agents` to the CLI; the default remains OpenCode.
